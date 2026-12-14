@@ -21,7 +21,7 @@ Much of my work concerns spectral questions in arithmetic and dynamics, includin
 
 - **Poissonian correlations of $\alpha n^d \bmod 1$**, with Nick Rome and Niclas Technau. Preprint (2026). [arXiv](https://arxiv.org/abs/2605.06974) · [PDF]({{ '/files/LRT.pdf' | relative_url }})
 
-- **Polyhedral bounds on the joint spectrum and temperedness of locally symmetric spaces**, with Tobias Weich and Lasse Wolf. *Duke Mathematical Journal*, accepted. [arXiv](https://arxiv.org/abs/2402.02530) · [PDF]({{ '/files/LWW2024.pdf' | relative_url }})
+- **Polyhedral bounds on the joint spectrum and temperedness of locally symmetric spaces**, with Tobias Weich and Lasse Wolf.*Duke Math. J.* **175**(16)  3025 - 3067 (2026)· [Journal](https://projecteuclid.org/journals/duke-mathematical-journal/volume-175/issue-16/Polyhedral-bounds-on-the-joint-spectrum-and-temperedness-of-locally/10.1215/00127094-2026-0003.short) · [arXiv](https://arxiv.org/abs/2402.02530) · [PDF]({{ '/files/LWW2024.pdf' | relative_url }})
 
 [View all publications]({{ '/publications/' | relative_url }})
 
