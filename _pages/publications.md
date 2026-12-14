@@ -47,7 +47,7 @@ With [A. Kontorovich](https://sites.math.rutgers.edu/~alexk/). *Bull. London Mat
 With [B. Tóth](https://sites.google.com/view/balint-toth-math/). *J. Math. Phys.* **66**(11), 113302 (2025), Editor's Pick · [Journal](https://pubs.aip.org/aip/jmp/article-abstract/66/11/113302/3372183/Diffusion-of-the-random-Lorentz-process-in-a?redirectedFrom=fulltext) · [arXiv](https://arxiv.org/abs/2411.03984) · [PDF]({{ '/files/LutskoToth2024.pdf' | relative_url }})
 
 **16. Polyhedral bounds on the joint spectrum and temperedness of locally symmetric spaces.**<br>
-With [T. Weich](https://www.uni-paderborn.de/person/49178) and [L. Wolf](https://www.uni-paderborn.de/person/45027). Accepted in *Duke Math. J.* (2024) · [arXiv](https://arxiv.org/abs/2402.02530) · [PDF]({{ '/files/LWW2024.pdf' | relative_url }})
+With [T. Weich](https://www.uni-paderborn.de/person/49178) and [L. Wolf](https://www.uni-paderborn.de/person/45027). *Duke Math. J.* **175**(16)  3025 - 3067 (2026)· [Journal](https://projecteuclid.org/journals/duke-mathematical-journal/volume-175/issue-16/Polyhedral-bounds-on-the-joint-spectrum-and-temperedness-of-locally/10.1215/00127094-2026-0003.short) · [arXiv](https://arxiv.org/abs/2402.02530) · [PDF]({{ '/files/LWW2024.pdf' | relative_url }})
 
 **15. An abstract spectral approach to horospherical equidistribution.**<br>
 *Nonlinearity* **38**(10), 105014 (2025) · [Journal](https://doi.org/10.1088/1361-6544/ae11ee) · [arXiv](https://arxiv.org/abs/2211.01900) · [PDF]({{ '/files/Effective_Horocycles.pdf' | relative_url }})
